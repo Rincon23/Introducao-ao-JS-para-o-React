@@ -1,0 +1,1 @@
+export const object2 = { vl1: 1, vl2: 'Exportando'}
